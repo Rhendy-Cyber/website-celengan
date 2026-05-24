@@ -1,0 +1,435 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Celengan Nusantara | Menabung Jadi Lebih Seru</title>
+    
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Poppins', 'sans-serif'],
+                    },
+                    colors: {
+                        wood: '#8B4513',
+                        woodDark: '#5C3A21',
+                        gold: '#D4AF37',
+                        cream: '#FDFBF7',
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style>
+        body {
+            background-color: theme('colors.cream');
+            overflow-x: hidden;
+        }
+
+        /* Glassmorphism Effect */
+        .glass-card {
+            background: rgba(255, 255, 255, 0.65);
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+            border: 1px solid rgba(255, 255, 255, 0.3);
+            box-shadow: 0 8px 32px 0 rgba(139, 69, 19, 0.1);
+        }
+
+        /* Floating Animation for Hero Image */
+        .float-anim {
+            animation: float 6s ease-in-out infinite;
+        }
+
+        @keyframes float {
+            0% { transform: translateY(0px); }
+            50% { transform: translateY(-15px); }
+            100% { transform: translateY(0px); }
+        }
+
+        /* Particle Background Animation */
+        .particles {
+            position: absolute;
+            top: 0; left: 0; width: 100%; height: 100%;
+            z-index: -1;
+            opacity: 0.3;
+            background-image: radial-gradient(theme('colors.gold') 1.5px, transparent 1.5px);
+            background-size: 60px 60px;
+            animation: moveBackground 20s linear infinite;
+        }
+
+        @keyframes moveBackground {
+            from { background-position: 0 0; }
+            to { background-position: 100% 100%; }
+        }
+
+        /* FAQ Accordion Transition */
+        .faq-content {
+            transition: max-height 0.3s ease-out, padding 0.3s ease;
+            max-height: 0;
+            overflow: hidden;
+        }
+    </style>
+</head>
+<body class="text-gray-800 antialiased">
+
+    <nav class="fixed w-full z-50 glass-card py-4 px-6 transition-all duration-300" id="navbar">
+        <div class="max-w-7xl mx-auto flex justify-between items-center">
+            <div class="text-2xl font-bold text-woodDark flex items-center gap-2">
+                <i class="fas fa-piggy-bank text-gold"></i> Nusantara
+            </div>
+            <div class="hidden md:flex space-x-8 font-semibold text-woodDark">
+                <a href="#beranda" class="hover:text-gold transition">Beranda</a>
+                <a href="#galeri" class="hover:text-gold transition">Galeri</a>
+                <a href="#testimoni" class="hover:text-gold transition">Testimoni</a>
+                <a href="#faq" class="hover:text-gold transition">FAQ</a>
+            </div>
+        </div>
+    </nav>
+
+    <section id="beranda" class="relative min-h-screen flex items-center pt-24 pb-12 overflow-hidden">
+        <div class="particles"></div>
+        <div class="max-w-7xl mx-auto px-6 grid md:grid-cols-2 gap-12 items-center relative z-10">
+            <div data-aos="fade-right" data-aos-duration="1000">
+                <div class="inline-block px-4 py-1 mb-6 rounded-full glass-card text-woodDark font-semibold text-sm border-gold/50 border">
+                    ⭐ Desain Eksklusif Budaya Indonesia
+                </div>
+                <h1 class="text-4xl md:text-6xl font-bold text-woodDark leading-tight mb-4">
+                    Celengan Nusantara <br>
+                    <span class="text-gold">Menabung Jadi Lebih Seru!</span>
+                </h1>
+                <p class="text-lg text-gray-600 mb-6 leading-relaxed">
+                    Celengan unik bernuansa budaya Indonesia, cocok untuk hadiah, koleksi, dan belajar menabung untuk mencapai impianmu.
+                </p>
+                <div class="text-4xl font-bold text-wood mb-8">
+                    Rp 7.000 <span class="text-sm text-gray-500 font-normal line-through">Rp 15.000</span>
+                </div>
+                
+                <div class="flex flex-col sm:flex-row gap-4">
+                    <a href="https://wa.me/6285793367975?text=Halo%20Rhendy,%20saya%20tertarik%20dengan%20Celengan%20Nusantara" target="_blank" class="px-8 py-4 bg-[#25D366] text-white font-bold rounded-xl shadow-lg hover:shadow-xl hover:-translate-y-1 transition-all duration-300 flex items-center justify-center gap-2 group">
+                        <i class="fab fa-whatsapp text-xl group-hover:scale-110 transition"></i> Chat WhatsApp (Rhendy)
+                    </a>
+                    <a href="https://wa.me/6285137660913?text=Halo%20Noval,%20saya%20ingin%20pesan%20Celengan%20Nusantara" target="_blank" class="px-8 py-4 bg-gradient-to-r from-wood to-woodDark text-white font-bold rounded-xl shadow-lg hover:shadow-xl hover:-translate-y-1 transition-all duration-300 flex items-center justify-center gap-2 group">
+                        <i class="fas fa-shopping-bag text-xl group-hover:scale-110 transition"></i> Pesan Produk (Noval)
+                    </a>
+                </div>
+            </div>
+
+            <div class="relative flex justify-center" data-aos="fade-up" data-aos-duration="1200" data-aos-delay="200">
+                <div class="absolute inset-0 bg-gold opacity-20 blur-[80px] rounded-full w-3/4 h-3/4 m-auto z-0"></div>
+                <img src="1779516283046.png" alt="Celengan Nusantara" class="w-full max-w-sm rounded-2xl shadow-2xl float-anim relative z-10 border-4 border-white object-cover">
+            </div>
+        </div>
+    </section>
+
+    <section class="py-10 bg-white/40 backdrop-blur-md border-y border-white/50">
+        <div class="max-w-5xl mx-auto px-6 flex flex-wrap justify-center gap-12 text-center" data-aos="fade-up">
+            <div>
+                <h3 class="text-3xl font-bold text-woodDark">10+</h3>
+                <p class="text-gray-600">Produk Terjual</p>
+            </div>
+            <div>
+                <h3 class="text-3xl font-bold text-woodDark">100%</h3>
+                <p class="text-gray-600">Bahan Berkualitas</p>
+            </div>
+            <div>
+                <h3 class="text-3xl font-bold text-woodDark">Unik</h3>
+                <p class="text-gray-600">Desain Interaktif</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="galeri" class="py-20 px-6">
+        <div class="max-w-7xl mx-auto text-center mb-12" data-aos="fade-up">
+            <h2 class="text-3xl md:text-4xl font-bold text-woodDark mb-4">Galeri Produk</h2>
+            <p class="text-gray-600 max-w-2xl mx-auto">Detail presisi dengan sistem pencatatan tabungan yang memotivasi (Target Rp 2.400.000 dan bisa di custom juga).</p>
+        </div>
+        
+        <div class="max-w-5xl mx-auto grid grid-cols-1 md:grid-cols-3 gap-8">
+            <div class="glass-card rounded-2xl p-4 overflow-hidden group cursor-pointer" data-aos="zoom-in" data-aos-delay="100">
+                <div class="h-64 bg-gray-200 rounded-xl mb-4 overflow-hidden relative">
+                    <img src="1779516283046.png" alt="Tampak Depan" class="w-full h-full object-cover object-center group-hover:scale-110 transition duration-500">
+                </div>
+                <h3 class="font-bold text-xl text-woodDark text-center">Desain Pantai & Ombak</h3>
+            </div>
+            <div class="glass-card rounded-2xl p-4 overflow-hidden group cursor-pointer" data-aos="zoom-in" data-aos-delay="200">
+                <div class="h-64 bg-gray-200 rounded-xl mb-4 overflow-hidden relative flex items-center justify-center bg-wood/10">
+                    <i class="fas fa-check-square text-6xl text-gold group-hover:scale-110 transition duration-500"></i>
+                </div>
+                <h3 class="font-bold text-xl text-woodDark text-center">Kotak Target Tabungan</h3>
+            </div>
+            <div class="glass-card rounded-2xl p-4 overflow-hidden group cursor-pointer" data-aos="zoom-in" data-aos-delay="300">
+                <div class="h-64 bg-gray-200 rounded-xl mb-4 overflow-hidden relative flex items-center justify-center bg-wood/10">
+                    <i class="fas fa-lock text-6xl text-wood group-hover:scale-110 transition duration-500"></i>
+                </div>
+                <h3 class="font-bold text-xl text-woodDark text-center">Tutup Aman & Presisi</h3>
+            </div>
+        </div>
+    </section>
+
+   <section id="testimoni" class="py-20 px-6 bg-gradient-to-b from-transparent to-white/50">
+        <div class="max-w-7xl mx-auto text-center mb-12" data-aos="fade-up">
+            <h2 class="text-3xl md:text-4xl font-bold text-woodDark mb-4">Apa Kata Mereka?</h2>
+            <p class="text-gray-600 max-w-2xl mx-auto">Ulasan jujur dari mereka yang telah merasakan serunya menabung dengan Celengan Nusantara.</p>
+        </div>
+        <div class="max-w-6xl mx-auto grid md:grid-cols-3 gap-6">
+            <div class="glass-card p-8 rounded-2xl relative flex flex-col justify-between" data-aos="fade-up" data-aos-delay="100">
+                <div>
+                    <i class="fas fa-quote-left text-3xl text-gold/30 absolute top-6 left-6"></i>
+                    <div class="flex text-gold mb-4 mt-4">
+                        <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                    </div>
+                    <p class="text-gray-700 mb-6 relative z-10">"Celengannya bagus banget! Anak saya jadi semangat buat coret-coret target tabungannya. Kualitasnya top dengan harga cuma 7 ribu."</p>
+                </div>
+                <div class="flex items-center gap-4">
+                    <div class="w-12 h-12 bg-wood rounded-full flex items-center justify-center text-white font-bold shrink-0">A</div>
+                    <div>
+                        <h4 class="font-bold text-woodDark">Andi R.</h4>
+                        <p class="text-sm text-gray-500">Orang Tua (Bandung)</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="glass-card p-8 rounded-2xl relative flex flex-col justify-between" data-aos="fade-up" data-aos-delay="200">
+                <div>
+                    <i class="fas fa-quote-left text-3xl text-gold/30 absolute top-6 left-6"></i>
+                    <div class="flex text-gold mb-4 mt-4">
+                        <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                    </div>
+                    <p class="text-gray-700 mb-6 relative z-10">"Desainnya kekinian tapi tetep ada unsur nusantaranya. Pas banget buat suvenir acara keluarga kemarin. Semua sepupu pada suka!"</p>
+                </div>
+                <div class="flex items-center gap-4">
+                    <div class="w-12 h-12 bg-gold rounded-full flex items-center justify-center text-white font-bold shrink-0">S</div>
+                    <div>
+                        <h4 class="font-bold text-woodDark">Siti M.</h4>
+                        <p class="text-sm text-gray-500">Pembeli Grosir (Subang)</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="glass-card p-8 rounded-2xl relative flex flex-col justify-between" data-aos="fade-up" data-aos-delay="300">
+                <div>
+                    <i class="fas fa-quote-left text-3xl text-gold/30 absolute top-6 left-6"></i>
+                    <div class="flex text-gold mb-4 mt-4">
+                        <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star-half-alt"></i>
+                    </div>
+                    <p class="text-gray-700 mb-6 relative z-10">"Respon adminnya (Mas Rhendy & Noval) cepet banget via WA. Barangnya sampai dengan selamat, packing buble wrap-nya tebel."</p>
+                </div>
+                <div class="flex items-center gap-4">
+                    <div class="w-12 h-12 bg-woodDark rounded-full flex items-center justify-center text-white font-bold shrink-0">B</div>
+                    <div>
+                        <h4 class="font-bold text-woodDark">Budi P.</h4>
+                        <p class="text-sm text-gray-500">Kolektor Unik (Bogor)</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="glass-card p-8 rounded-2xl relative flex flex-col justify-between" data-aos="fade-up" data-aos-delay="400">
+                <div>
+                    <i class="fas fa-quote-left text-3xl text-gold/30 absolute top-6 left-6"></i>
+                    <div class="flex text-gold mb-4 mt-4">
+                        <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                    </div>
+                    <p class="text-gray-700 mb-6 relative z-10">"Saya pesan 30 pcs untuk media pembelajaran tabungan murid TK saya. Sangat interaktif karena ada checklist targetnya. Sangat direkomendasikan!"</p>
+                </div>
+                <div class="flex items-center gap-4">
+                    <div class="w-12 h-12 bg-amber-700 rounded-full flex items-center justify-center text-white font-bold shrink-0">D</div>
+                    <div>
+                        <h4 class="font-bold text-woodDark">Dewi K.</h4>
+                        <p class="text-sm text-gray-500">Guru TK (Cirebon)</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="glass-card p-8 rounded-2xl relative flex flex-col justify-between" data-aos="fade-up" data-aos-delay="500">
+                <div>
+                    <i class="fas fa-quote-left text-3xl text-gold/30 absolute top-6 left-6"></i>
+                    <div class="flex text-gold mb-4 mt-4">
+                        <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                    </div>
+                    <p class="text-gray-700 mb-6 relative z-10">"Beli buat keponakan, eh malah saya ikutan beli lagi buat target beli sepatu baru. Gak nyangka harga 7 ribu tapi serapi ini buatannya."</p>
+                </div>
+                <div class="flex items-center gap-4">
+                    <div class="w-12 h-12 bg-yellow-600 rounded-full flex items-center justify-center text-white font-bold shrink-0">R</div>
+                    <div>
+                        <h4 class="font-bold text-woodDark">Rian H.</h4>
+                        <p class="text-sm text-gray-500">Karyawan Swasta (Bandung)</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="glass-card p-8 rounded-2xl relative flex flex-col justify-between" data-aos="fade-up" data-aos-delay="600">
+                <div>
+                    <i class="fas fa-quote-left text-3xl text-gold/30 absolute top-6 left-6"></i>
+                    <div class="flex text-gold mb-4 mt-4">
+                        <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                    </div>
+                    <p class="text-gray-700 mb-6 relative z-10">"Awalnya ragu karena harganya murah banget, pas dateng ternyata bahannya kokoh dan stikernya laminasi doff premium. Mantap pol pokoknya!"</p>
+                </div>
+                <div class="flex items-center gap-4">
+                    <div class="w-12 h-12 bg-stone-600 rounded-full flex items-center justify-center text-white font-bold shrink-0">E</div>
+                    <div>
+                        <h4 class="font-bold text-woodDark">Eka W.</h4>
+                        <p class="text-sm text-gray-500">Reseller (Jamika)</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+  <section id="faq" class="py-20 px-6">
+        <div class="max-w-3xl mx-auto" data-aos="fade-up">
+            <h2 class="text-3xl md:text-4xl font-bold text-woodDark text-center mb-10">Pertanyaan Sering Diajukan (FAQ)</h2>
+            
+            <div class="space-y-4">
+                <div class="glass-card rounded-xl overflow-hidden">
+                    <button class="faq-btn w-full text-left px-6 py-5 font-bold text-woodDark flex justify-between items-center focus:outline-none">
+                        Berapa harga satu buah Celengan Nusantara?
+                        <i class="fas fa-chevron-down text-wood transition-transform duration-300"></i>
+                    </button>
+                    <div class="faq-content px-6 bg-white/30 text-gray-700">
+                        <p class="pb-5">Harganya sangat terjangkau, hanya <strong>Rp 7.000</strong> per pcs.</p>
+                    </div>
+                </div>
+
+                <div class="glass-card rounded-xl overflow-hidden">
+                    <button class="faq-btn w-full text-left px-6 py-5 font-bold text-woodDark flex justify-between items-center focus:outline-none">
+                        Bagaimana cara memesannya?
+                        <i class="fas fa-chevron-down text-wood transition-transform duration-300"></i>
+                    </button>
+                    <div class="faq-content px-6 bg-white/30 text-gray-700">
+                        <p class="pb-5">Kamu bisa langsung menekan tombol WhatsApp di bagian atas website ini untuk terhubung langsung dengan admin Rhendy atau Noval guna mendiskusikan jumlah pesanan dan detail pengiriman.</p>
+                    </div>
+                </div>
+
+                <div class="glass-card rounded-xl overflow-hidden">
+                    <button class="faq-btn w-full text-left px-6 py-5 font-bold text-woodDark flex justify-between items-center focus:outline-none">
+                        Bahan celengannya terbuat dari apa?
+                        <i class="fas fa-chevron-down text-wood transition-transform duration-300"></i>
+                    </button>
+                    <div class="faq-content px-6 bg-white/30 text-gray-700">
+                        <p class="pb-5">Terbuat dari bahan komposit silinder kokoh dengan tutup presisi dan lapisan luar stiker berkualitas premium yang tahan pudar serta aman digunakan anak-anak.</p>
+                    </div>
+                </div>
+
+                <div class="glass-card rounded-xl overflow-hidden">
+                    <button class="faq-btn w-full text-left px-6 py-5 font-bold text-woodDark flex justify-between items-center focus:outline-none">
+                        Apakah bisa kustom nominal target tabungan?
+                        <i class="fas fa-chevron-down text-wood transition-transform duration-300"></i>
+                    </button>
+                    <div class="faq-content px-6 bg-white/30 text-gray-700">
+                        <p class="pb-5">Tentu saja bisa! Untuk pemesanan dalam jumlah tertentu, kamu bisa mengajukan kustomisasi nominal target (misalnya target Rp 1 Juta, Rp 5 Juta, dll.) kepada admin saat melakukan pemesanan via WhatsApp.</p>
+                    </div>
+                </div>
+
+                <div class="glass-card rounded-xl overflow-hidden">
+                    <button class="faq-btn w-full text-left px-6 py-5 font-bold text-woodDark flex justify-between items-center focus:outline-none">
+                        Dari mana produk dikirim dan apakah aman untuk pengiriman luar kota?
+                        <i class="fas fa-chevron-down text-wood transition-transform duration-300"></i>
+                    </button>
+                    <div class="faq-content px-6 bg-white/30 text-gray-700">
+                        <p class="pb-5">Produk dikirim langsung dari Indonesia. Kami memastikan setiap paket dibungkus dengan proteksi ekstra (seperti menggunakan bubble wrap tebal) agar celengan tidak penyok dan sampai dalam kondisi sempurna di tangan kamu.</p>
+                    </div>
+                </div>
+
+                <div class="glass-card rounded-xl overflow-hidden">
+                    <button class="faq-btn w-full text-left px-6 py-5 font-bold text-woodDark flex justify-between items-center focus:outline-none">
+                        Apa saja metode pembayaran yang tersedia?
+                        <i class="fas fa-chevron-down text-wood transition-transform duration-300"></i>
+                    </button>
+                    <div class="faq-content px-6 bg-white/30 text-gray-700">
+                        <p class="pb-5">Kami menerima pembayaran melalui transfer Bank utama di Indonesia serta berbagai layanan e-wallet (seperti Dana, OVO, atau GoPay) untuk mempermudah proses transaksi kamu.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="bg-woodDark pt-16 pb-8 px-6 mt-12 relative overflow-hidden">
+        <div class="absolute inset-0 opacity-10 bg-[radial-gradient(#D4AF37_1px,transparent_1px)] [background-size:20px_20px]"></div>
+        
+        <div class="max-w-7xl mx-auto grid md:grid-cols-3 gap-8 mb-10 relative z-10 border-b border-wood/50 pb-10">
+            <div>
+                <h3 class="text-2xl font-bold text-white mb-4"><i class="fas fa-piggy-bank text-gold"></i> Celengan Nusantara</h3>
+                <p class="text-gray-300 mb-6">Membantu kamu mencapai impian dengan cara menabung yang seru dan menyenangkan.</p>
+            </div>
+            <div>
+                <h4 class="text-lg font-bold text-gold mb-4">Kontak Penjual</h4>
+                <ul class="text-gray-300 space-y-2">
+                    <li><i class="fab fa-whatsapp mr-2"></i> 0857-9336-7975 (Rhendy)</li>
+                    <li><i class="fab fa-whatsapp mr-2"></i> 0851-3766-0913 (Noval)</li>
+                    <li><i class="fas fa-map-marker-alt mr-2"></i> Pengiriman dari Indonesia</li>
+                </ul>
+            </div>
+            <div>
+                <h4 class="text-lg font-bold text-gold mb-4">Ikuti Kami</h4>
+                <div class="flex space-x-4">
+                    <a href="#" class="w-10 h-10 rounded-full bg-wood flex items-center justify-center text-white hover:bg-gold transition-colors duration-300"><i class="fab fa-instagram"></i></a>
+                    <a href="#" class="w-10 h-10 rounded-full bg-wood flex items-center justify-center text-white hover:bg-gold transition-colors duration-300"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#" class="w-10 h-10 rounded-full bg-wood flex items-center justify-center text-white hover:bg-gold transition-colors duration-300"><i class="fab fa-tiktok"></i></a>
+                </div>
+            </div>
+        </div>
+        <div class="text-center text-gray-400 relative z-10 text-sm">
+            &copy; 2026 Celengan Nusantara. All rights reserved.
+        </div>
+    </footer>
+
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+        // Initialize Animate On Scroll
+        AOS.init({
+            once: true,
+            offset: 100,
+        });
+
+        // FAQ Accordion Logic
+        const faqBtns = document.querySelectorAll('.faq-btn');
+        faqBtns.forEach(btn => {
+            btn.addEventListener('click', function() {
+                const content = this.nextElementSibling;
+                const icon = this.querySelector('i');
+                
+                // Close all others
+                faqBtns.forEach(otherBtn => {
+                    if (otherBtn !== btn) {
+                        otherBtn.nextElementSibling.style.maxHeight = null;
+                        otherBtn.querySelector('i').style.transform = 'rotate(0deg)';
+                    }
+                });
+
+                // Toggle current
+                if (content.style.maxHeight) {
+                    content.style.maxHeight = null;
+                    icon.style.transform = 'rotate(0deg)';
+                } else {
+                    content.style.maxHeight = content.scrollHeight + "px";
+                    icon.style.transform = 'rotate(180deg)';
+                }
+            });
+        });
+
+        // Navbar blur effect on scroll
+        window.addEventListener('scroll', () => {
+            const nav = document.getElementById('navbar');
+            if (window.scrollY > 50) {
+                nav.classList.add('shadow-md');
+                nav.style.background = 'rgba(255, 255, 255, 0.85)';
+            } else {
+                nav.classList.remove('shadow-md');
+                nav.style.background = 'rgba(255, 255, 255, 0.65)';
+            }
+        });
+    </script>
+</body>
+</html>
